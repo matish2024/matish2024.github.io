@@ -1,0 +1,20 @@
+# Matish Shrestha: personal website
+
+Source for https://matish2024.github.io, a one-page site in plain HTML, CSS and JavaScript. There is nothing to install or build.
+
+| File | What it does |
+|---|---|
+| `index.html` | All the text and links |
+| `style.css` | Colours, layout, dark mode and print styles |
+| `script.js` | The light/dark mode button |
+| `assets/` | Favicon and social preview image |
+
+## Preview
+
+Open `index.html` in a browser.
+
+## Update
+
+Edit `index.html`, then commit to `main`. GitHub Pages republishes the site automatically, usually within a few minutes.
+
+`.gitignore` keeps PDF and Word files out of Git, so private documents aren't committed by accident.
