@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded", function () {
       reveal.unobserve(entry.target);
     });
   }, { rootMargin: "0px 0px -6% 0px" });
-  document.querySelectorAll("section > h2, .body:not(.timeline), .timeline .entry").forEach(function (block) {
+  document.querySelectorAll(".checks, section h2, .tile, .after, #contact .body").forEach(function (block) {
     block.classList.add("reveal");
     reveal.observe(block);
   });
