@@ -3,5 +3,8 @@
 *.doc
 *.docx
 
+# The public CV behind the download button is the one exception
+!assets/Matish-Shrestha-CV.pdf
+
 # macOS
 .DS_Store
