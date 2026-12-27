@@ -17,6 +17,6 @@ Open `index.html` in a browser.
 
 Edit `index.html`, then commit to `main`. GitHub Pages republishes the site automatically, usually within a few minutes.
 
-If you change `style.css` or `script.js`, also raise the number after `?v=` in `index.html` (for example `style.css?v=5`). Otherwise returning visitors may see the new page with the old styles.
+If you change `style.css` or `script.js`, also raise the number after `?v=` in `index.html` (for example `style.css?v=6`). Otherwise returning visitors may see the new page with the old styles.
 
 `.gitignore` keeps PDF and Word files out of Git, so private documents aren't committed by accident.
