@@ -1,0 +1,7 @@
+# Keep the original CV and any other private documents out of the public repo
+*.pdf
+*.doc
+*.docx
+
+# macOS
+.DS_Store

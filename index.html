@@ -25,7 +25,8 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="wrap bar">
+  <header class="top">
+    <div class="wrap bar">
     <nav aria-label="Main">
       <ul>
         <li><a href="#about">About</a></li>
@@ -35,16 +36,33 @@
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <button id="theme-toggle" type="button" hidden>Dark mode</button>
+    <button id="theme-toggle" type="button" aria-label="Switch to dark mode" hidden>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+    </button>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
   </header>
 
   <main id="main" class="wrap" tabindex="-1">
     <div class="intro">
+      <div class="hello">
       <h1>Matish Shrestha</h1>
       <p class="role">QA Engineer at Aoka</p>
       <p class="lead">6 years in manual, automated and API testing, plus a background in network engineering.</p>
       <p class="place">Kathmandu, Nepal</p>
       <a class="button" href="mailto:sthmatis3@gmail.com">Email me</a>
+      </div>
+      <div class="checks">
+        <h2>What I do</h2>
+        <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path pathLength="1" d="M7 12.5l3.5 3.5L17 9"/></svg>Test planning and test case design</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path pathLength="1" d="M7 12.5l3.5 3.5L17 9"/></svg>Functional and regression testing</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path pathLength="1" d="M7 12.5l3.5 3.5L17 9"/></svg>REST API testing with Postman</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path pathLength="1" d="M7 12.5l3.5 3.5L17 9"/></svg>Playwright and Cypress automation</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path pathLength="1" d="M7 12.5l3.5 3.5L17 9"/></svg>Defect reporting and release validation</li>
+        </ul>
+      </div>
     </div>
 
     <section id="about" aria-labelledby="about-title">
@@ -57,7 +75,7 @@
 
     <section id="experience" aria-labelledby="experience-title">
       <h2 id="experience-title">Experience</h2>
-      <div class="body">
+      <div class="body timeline">
         <article class="entry">
           <h3>QA Engineer, Aoka</h3>
           <p class="meta">March 2026 – Present · Fort Worth, TX (Remote)</p>
@@ -112,11 +130,11 @@
       <div class="body">
         <dl class="skills">
           <dt>Testing</dt>
-          <dd>Test planning, test case design, test execution and reporting, bug reporting</dd>
+          <dd><ul><li>Test planning</li><li>Test case design</li><li>Test execution and reporting</li><li>Bug reporting</li></ul></dd>
           <dt>Automation and API</dt>
-          <dd>Playwright, Cypress, Postman, REST API testing, CI/CD</dd>
+          <dd><ul><li>Playwright</li><li>Cypress</li><li>Postman</li><li>REST API testing</li><li>CI/CD</li></ul></dd>
           <dt>Tracking and test management</dt>
-          <dd>Jira, Trello, Testmo, TestRail</dd>
+          <dd><ul><li>Jira</li><li>Trello</li><li>Testmo</li><li>TestRail</li></ul></dd>
         </dl>
       </div>
     </section>

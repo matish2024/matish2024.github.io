@@ -5,8 +5,8 @@ Source for https://matish2024.github.io, a one-page site in plain HTML, CSS and 
 | File | What it does |
 |---|---|
 | `index.html` | All the text and links |
-| `style.css` | Colours, layout, dark mode and print styles |
-| `script.js` | The light/dark mode button |
+| `style.css` | Colours, layout, dark mode, animations and print styles |
+| `script.js` | The light/dark mode button, scroll animations and menu highlight |
 | `assets/` | Favicon and social preview image |
 
 ## Preview
