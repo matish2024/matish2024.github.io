@@ -62,7 +62,7 @@ main:focus { outline: none; }
 /* Top bar */
 .top { position: sticky; top: 0; z-index: 2; background: var(--bg); }
 @supports (backdrop-filter: blur(1px)) {
-  .top { background: color-mix(in srgb, var(--bg) 78%, transparent); backdrop-filter: saturate(180%) blur(20px); }
+  .top { background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: saturate(180%) blur(20px); }
 }
 .bar { display: flex; align-items: center; gap: 1.5rem; min-height: 3rem; }
 .name { margin-right: auto; font-weight: 600; font-size: 1.1875rem; color: var(--text); }
@@ -134,7 +134,7 @@ section:not(.alt) .tile { background: var(--band); }
 .mail { font-size: clamp(1.375rem, 5vw, 2.5rem); line-height: 1.2; font-weight: 600; letter-spacing: -0.02em; overflow-wrap: anywhere; }
 .profiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 2rem; margin-top: 1.25rem; }
 
-footer { padding-block: 1.25rem; background: var(--band); color: var(--muted); font-size: 0.8125rem; letter-spacing: 0; }
+footer { padding-block: 1.25rem; background: var(--band); border-top: 1px solid var(--line); color: var(--muted); font-size: 0.8125rem; letter-spacing: 0; }
 
 @media (max-width: 47.99rem) {
   .name { display: none; }
@@ -142,7 +142,7 @@ footer { padding-block: 1.25rem; background: var(--band); color: var(--muted); f
   .bar ul { gap: 1rem; }
 }
 @media (max-width: 30rem) {
-  .bar li:first-child { display: none; } /* About is already next on screen */
+  .bar .wide { display: none; } /* not enough room for every link; both are a short scroll away */
 }
 @media (min-width: 48rem) {
   .checks { grid-template-columns: 2fr 3fr; }
@@ -187,7 +187,7 @@ footer { padding-block: 1.25rem; background: var(--band); color: var(--muted); f
     .statement span {
       color: transparent; background: linear-gradient(90deg, var(--text) 50%, var(--faint) 50%) 0 0 / 200% 100%;
       -webkit-background-clip: text; background-clip: text;
-      animation: fill linear both; animation-timeline: --statement; animation-range: entry 100% cover 55%;
+      animation: fill linear both; animation-timeline: --statement; animation-range: entry 100% cover 45%;
     }
   }
 }
@@ -198,12 +198,12 @@ footer { padding-block: 1.25rem; background: var(--band); color: var(--muted); f
 
 /* Printed bio-data sheet */
 @media print {
-  @page { margin: 15mm; }
+  @page { margin: 13mm 15mm; }
   :root, :root:not([data-theme="light"]), :root[data-theme="dark"] {
     color-scheme: light;
     --bg: #fff; --band: #fff; --tile: #fff; --text: #000; --muted: #444; --line: #bbb; --link: #0055aa;
   }
-  body { font-size: 10pt; line-height: 1.4; letter-spacing: 0; }
+  body { font-size: 9.5pt; line-height: 1.35; letter-spacing: 0; }
   .top, .skip, .actions, .checks, footer { display: none; }
   .wrap { max-width: none; padding: 0; }
   .hello { padding: 0 0 5mm; text-align: left; }
@@ -214,23 +214,26 @@ footer { padding-block: 1.25rem; background: var(--band); color: var(--muted); f
   section > .wrap { display: grid; grid-template-columns: 30mm 1fr; gap: 5mm; }
   section h2 { font-size: 12pt; line-height: 1.3; letter-spacing: 0; }
   .body { margin: 0; }
-  .statement, .after { max-width: none; margin: 0; font-size: 10pt; line-height: 1.4; font-weight: 400; letter-spacing: 0; color: var(--text); }
-  .tile, section:not(.alt) .tile { padding: 0; background: none; border-radius: 0; break-inside: avoid; }
-  .jobs, .learning { display: block; }
-  .job + .job, .learning .tile + .tile { margin-top: 4mm; }
+  .statement, .after { max-width: none; margin: 0; font-size: 9.5pt; line-height: 1.35; font-weight: 400; letter-spacing: 0; color: var(--text); }
+  .tile, section:not(.alt) .tile { padding: 0; background: none; border-radius: 0; }
+  .points li, .skills .tile, .learning .tile, #contact { break-inside: avoid; }
+  .job-top, .headline { break-after: avoid; }
+  .jobs { display: block; }
+  .learning { grid-template-columns: 1fr 1fr; gap: 5mm; }
+  .job + .job { margin-top: 3.5mm; }
   .job h3, .learning h3 { font-size: 11pt; letter-spacing: 0; }
   .job-top { display: grid; grid-template-columns: 1fr auto; gap: 0 5mm; }
   .job-top > :nth-child(3) { grid-area: 1 / 2; text-align: right; }
   .job-top > :nth-child(4) { grid-area: 2 / 2; text-align: right; }
-  .headline { max-width: none; margin-top: 1mm; font-size: 10pt; line-height: 1.4; letter-spacing: 0; }
+  .headline { max-width: none; margin-top: 1mm; font-size: 9.5pt; line-height: 1.35; letter-spacing: 0; }
   .points { display: block; margin-top: 0.5mm; padding-left: 4mm; list-style: disc; color: var(--text); }
   .points li { padding: 0.3mm 0; }
   .skills { grid-template-columns: repeat(3, 1fr); gap: 4mm; }
-  .skills h3 { font-size: 10pt; }
+  .skills h3 { font-size: 9.5pt; }
   .skills ul, .learning ul { margin-top: 1mm; }
-  .skills li, .learning li { padding: 0; font-size: 10pt; line-height: 1.4; font-weight: 400; letter-spacing: 0; }
+  .skills li, .learning li { padding: 0; font-size: 9.5pt; line-height: 1.35; font-weight: 400; letter-spacing: 0; }
   .learning p { margin: 0; }
   .learning p + h3 { margin-top: 2mm; }
-  .mail { font-size: 10pt; font-weight: 400; letter-spacing: 0; }
+  .mail { font-size: 9.5pt; font-weight: 400; letter-spacing: 0; }
   .profiles { display: block; margin: 0; }
 }

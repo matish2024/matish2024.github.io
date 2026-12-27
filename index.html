@@ -19,8 +19,8 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="script.js?v=3"></script>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="script.js?v=4"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -30,8 +30,9 @@
       <a class="name" href="#main">Matish Shrestha</a>
       <nav aria-label="Main">
         <ul>
-          <li><a href="#about">About</a></li>
+          <li class="wide"><a href="#about">About</a></li>
           <li><a href="#experience">Experience</a></li>
+          <li class="wide"><a href="#projects">Projects</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#education">Education</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -52,12 +53,12 @@
         <p class="lead">6 years in manual, automated and API testing, plus a background in network engineering.</p>
         <p class="place">Kathmandu, Nepal</p>
         <p class="actions">
-          <a class="button" href="mailto:sthmatis3@gmail.com">Email me</a>
-          <a class="more" href="#experience">See my experience</a>
+          <a class="button" href="mailto:sthmatis3@gmail.com">Send an email</a>
+          <a class="more" href="#experience">View experience</a>
         </p>
       </div>
       <div class="checks">
-        <h2>What I do</h2>
+        <h2>Areas of expertise</h2>
         <ul>
             <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path pathLength="1" d="M7 12.5l3.5 3.5L17 9"/></svg>Test planning and test case design</li>
             <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path pathLength="1" d="M7 12.5l3.5 3.5L17 9"/></svg>Functional and regression testing</li>
@@ -72,8 +73,8 @@
       <div class="wrap">
         <h2 id="about-title">About</h2>
         <div class="body">
-          <p class="statement"><span>I started out in network engineering and moved into QA in 2020. Since then I’ve worked across manual and automated testing in Agile teams.</span></p>
-          <p class="after">I work with developers, designers and product managers throughout development, and I’ve mentored QA teams on process and automation.</p>
+          <p class="statement"><span>QA Engineer experienced in manual and automated testing within Agile teams, and in collaborating with developers from different countries.</span></p>
+          <p class="after">I began my career in network engineering and moved into quality assurance in 2020. I work closely with developers, designers and product managers throughout the software development life cycle, and have mentored QA teams on processes and automation.</p>
         </div>
       </div>
     </section>
@@ -89,12 +90,12 @@
               <p class="meta">March 2026 – Present</p>
               <p class="meta">Fort Worth, TX (Remote)</p>
             </div>
-            <p class="headline">Manual testing for a municipal services platform built on Ruby on Rails.</p>
+            <p class="headline">Manual testing of a municipal services platform built on Ruby on Rails.</p>
             <ul class="points">
-              <li><strong>Coverage.</strong> I design and execute tests for permits, projects, inspections, role-based workflows and notifications.</li>
-              <li><strong>Access control.</strong> I test permissions across applicant, city, inspector and internal roles, including access restrictions.</li>
-              <li><strong>APIs.</strong> I validate REST API-driven workflows, including project listing, filtering, response behavior and UI/API consistency.</li>
-              <li><strong>Releases.</strong> I review requirements and designs for edge cases and release risks, then validate across development, staging and production.</li>
+              <li><strong>Coverage.</strong> Design and execute manual tests for permits, projects, inspections, role-based workflows and notifications.</li>
+              <li><strong>Access control.</strong> Test permissions across applicant, city, inspector and internal roles, including access restrictions and notification behavior.</li>
+              <li><strong>Releases.</strong> Review requirements and designs for edge cases and release risks, and validate across development, staging and production.</li>
+              <li><strong>Issue tracking.</strong> Track issues in Trello, working with designers, developers and product managers.</li>
             </ul>
           </article>
           <article class="tile job">
@@ -108,7 +109,7 @@
             <ul class="points">
               <li><strong>Process.</strong> Improved team workflows, increasing clarity, speed and release quality.</li>
               <li><strong>Automation.</strong> Led the implementation and maintenance of automation frameworks using Playwright.</li>
-              <li><strong>Testing.</strong> Wrote and ran test plans, cases and scripts for ecommerce applications, across manual, exploratory, API and mobile testing.</li>
+              <li><strong>Testing.</strong> Developed and executed test plans, cases and scripts for ecommerce applications, across manual, exploratory, API and mobile testing.</li>
               <li><strong>Early feedback.</strong> Helped refine acceptance criteria and reduce late-stage changes in requirement and design reviews.</li>
               <li><strong>Defects.</strong> Documented and tracked defects in Jira, working with developers and product teams to resolve them quickly.</li>
               <li><strong>Mentoring.</strong> Guided QA team members and developers on best practices, automation strategies and testing methodologies.</li>
@@ -148,7 +149,34 @@
       </div>
     </section>
 
-    <section id="skills" aria-labelledby="skills-title">
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <h2 id="projects-title">Projects</h2>
+        <div class="body">
+          <article class="tile job">
+            <div class="job-top">
+              <h3>Test management platform for Playwright</h3>
+              <p class="job-role">Own project</p>
+              <p class="meta">In development</p>
+              <p class="meta">Ruby on Rails, PostgreSQL</p>
+            </div>
+            <p class="headline">A web application that keeps manual testing and Playwright automation in one place.</p>
+            <ul class="points">
+              <li><strong>Test cases.</strong> Organises manual test cases in folders, with version history, a review and approval process, and CSV import and export.</li>
+              <li><strong>Test plans.</strong> Records the result of each case and step, with comments and evidence such as screenshots and logs.</li>
+              <li><strong>Playwright scripts.</strong> Connects to GitHub repositories, lists the tests in each Playwright file and links them to the manual cases they cover.</li>
+              <li><strong>Test runs.</strong> Runs Playwright suites through GitHub Actions, on demand or on a schedule, by file, by tag or for failed tests only.</li>
+              <li><strong>Reports.</strong> Processes each Playwright report and stores its results, screenshots, videos and traces. Any two runs can be compared.</li>
+              <li><strong>Failure analysis.</strong> Separates test failures from infrastructure errors, groups failures by cause, and identifies flaky tests so they can be quarantined.</li>
+              <li><strong>Bug reports.</strong> Drafts a bug report from a failed manual or automated test, and links it to Jira issues or Trello cards.</li>
+              <li><strong>Access and security.</strong> Provides role-based permissions, two-factor sign-in and an activity log.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="alt" aria-labelledby="skills-title">
       <div class="wrap">
         <h2 id="skills-title">Skills</h2>
         <div class="body skills">
@@ -184,7 +212,7 @@
       </div>
     </section>
 
-    <section id="education" class="alt" aria-labelledby="education-title">
+    <section id="education" aria-labelledby="education-title">
       <div class="wrap">
         <h2 id="education-title">Education</h2>
         <div class="body learning">
@@ -209,12 +237,13 @@
       </div>
     </section>
 
-    <section id="contact" aria-labelledby="contact-title">
+    <section id="contact" class="alt" aria-labelledby="contact-title">
       <div class="wrap">
         <h2 id="contact-title">Contact</h2>
         <div class="body">
           <p class="mail"><a href="mailto:sthmatis3@gmail.com">sthmatis3@gmail.com</a></p>
           <ul class="profiles">
+            <li>Phone: <a href="tel:+9779860821460">+977 9860821460</a></li>
             <li>LinkedIn: <a href="https://www.linkedin.com/in/matish/">linkedin.com/in/matish</a></li>
             <li>GitHub: <a href="https://github.com/matish2024">github.com/matish2024</a></li>
           </ul>
